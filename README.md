@@ -1,7 +1,29 @@
-# Netflix_Dashboard_PowerBI
-This Power BI project provides a comprehensive analysis of Netflix's movie and TV show data, sourced from real datasets available online. The dashboard is designed to offer insights into the global distribution, ratings, and popularity of content available on Netflix.
-Data Processing: Utilized DAX queries and Power BI's Query Editor to clean, transform, and model the Netflix dataset.
-Visualizations: Created multiple interactive charts and graphs to display:
+# Netflix Data Analysis – Power BI Dashboard
+This Power BI project delivers a comprehensive analysis of Netflix movies and TV shows using publicly available datasets. The interactive dashboard provides insights into global content distribution, ratings, genres, and overall content trends.
+
+🔧 Data Processing
+
+Cleaned and transformed raw data using Power BI Query Editor (Power Query).
+
+Built data models and implemented DAX measures for advanced calculations and insights.
+
+📈 Visualizations
+
+The dashboard includes interactive visualisations to explore:
+
+Content distribution by country
+
+Movie vs. TV show breakdown
+
+Ratings classification
+
+Genre analysis
+
+Release year trends
+
+Content popularity insights
+
+This project demonstrates strong data modelling, transformation, and visualisation skills using Power BI to generate actionable insights from real-world data.
  ![Screenshot 2024-08-31 183020](https://github.com/user-attachments/assets/3bed66d7-9496-40a4-a6d4-e74c9b5ca9f0)
 
 Ratings-wise distribution of Netflix content.
